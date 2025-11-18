@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduBoard Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header class="mobile-header">
+    <div class="header-left">
+      <h2>EduBoard</h2>
+    </div>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <div class="logo">
+        <h2>EduBoard</h2>
+      </div>
+      <nav class="nav-links">
+        <a href="#"><i class="fas fa-home"></i><span>Dashboard</span></a>
+        <a href="#"><i class="fas fa-book"></i><span>Subjects</span></a>
+        <a href="#"><i class="fas fa-calendar-check"></i><span>Attendance</span></a>
+        <a href="#"><i class="fas fa-user"></i><span>Profile</span></a>
+        <a href="#"><i class="fas fa-cog"></i><span>Settings</span></a>
+      </nav>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <main class="main-content">
+    <header class="header">
+        <div class="profile">
+            <img src="assets/avatar.png" alt="Avatar">
+            <h1 class="header-title">Welcome, Shah</h1>
+     </div>
+    <i class="fas fa-bell"></i>
+    </header>
+
+    <section class="cards">
+      <div class="card"><h3>GPA</h3><p>3.8</p></div>
+      <div class="card"><h3>Attendance</h3><p>92%</p></div>
+      <div class="card"><h3>Assignments Due</h3><p>3</p></div>
+      <div class="card"><h3>Total Credits</h3><p>120</p></div>
+    </section>
+
+    <section class="student-overview">
+        <section class="profile-info">
+          <h2>Profile</h2>
+          <div class="profile-card">
+            <p><strong>Name:</strong> Shah</p>
+            <p><strong>Roll No:</strong> 17112025</p>
+            <p><strong>Email:</strong> shah@gmail.com</p>
+            <p><strong>College:</strong> Madras University</p>
+            <p><strong>Department:</strong> Computer Science</p>
+          </div>
+        </section>
+
+        <section class="progress-section">
+          <h2>Subject Progress</h2>
+          <table>
+            <thead><tr><th>Subject</th><th>Completion</th></tr></thead>
+            <tbody>
+              <tr><td>Java and Data Structures</td><td><div class="progress-bar"><div class="progress" style="width: 80%;"></div></div></td></tr>
+              <tr><td>Computer Organization</td><td><div class="progress-bar"><div class="progress" style="width: 65%;"></div></div></td></tr>
+              <tr><td>Operating Systems</td><td><div class="progress-bar"><div class="progress" style="width: 50%;"></div></div></td></tr>
+              <tr><td>Web Technology</td><td><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+    </section>
+
+    <section class="deadlines">
+      <h2>Upcoming Deadlines</h2>
+      <ul>
+        <li><span class="date">Nov 20</span>Java Assignment</li>
+        <li><span class="date">Nov 22</span>OS Lab Report</li>
+        <li><span class="date">Nov 25</span>Web Technology Project</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.getElementById('overlay');
+
+    hamburger.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+      overlay.classList.toggle('active');
+    });
+
+    overlay.addEventListener('click', () => {
+      sidebar.classList.remove('open');
+      overlay.classList.remove('active');
+    });
+  </script>
+</body>
+</html>
